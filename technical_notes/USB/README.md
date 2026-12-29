@@ -1,0 +1,1 @@
+# USB Notes\n\nCreate separate notes for enumeration, descriptors, endpoint 0, transfer types, and analyzer-based debugging.\n

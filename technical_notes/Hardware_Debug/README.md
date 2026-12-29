@@ -1,0 +1,1 @@
+# Hardware Debug Notes\n\nRecord measurement objective, instrument setup, probe points, expected waveform, observed waveform, interpretation, and conclusion.\n

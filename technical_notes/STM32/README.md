@@ -1,0 +1,1 @@
+# STM32 Notes\n\nCreate notes for clocks, GPIO, interrupts, DMA, peripheral drivers, and debugging.\n

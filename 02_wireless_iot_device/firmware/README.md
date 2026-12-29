@@ -1,0 +1,1 @@
+# Firmware\n\nFirmware source will be added after the platform and SDK version are selected. Never commit credentials or private keys.\n

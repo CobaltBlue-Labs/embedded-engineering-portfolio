@@ -1,0 +1,1 @@
+# Documentation\n\nStore wireless architecture, MQTT behavior, OTA design, security notes, and measurement methodology here.\n

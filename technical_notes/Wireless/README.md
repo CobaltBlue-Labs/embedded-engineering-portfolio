@@ -1,0 +1,1 @@
+# Wireless Notes\n\nCreate notes for Wi-Fi, MQTT, BLE/NearLink topics where disclosure is permitted, OTA, power, and reliability.\n

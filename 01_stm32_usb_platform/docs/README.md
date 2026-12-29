@@ -1,0 +1,1 @@
+# Documentation\n\nStore architecture diagrams, interface descriptions, design decisions, and USB analysis here.\n
